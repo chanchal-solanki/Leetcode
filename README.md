@@ -73,6 +73,7 @@
 | [0133-clone-graph](https://github.com/chanchal-solanki/Leetcode/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/chanchal-solanki/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0207-course-schedule](https://github.com/chanchal-solanki/Leetcode/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0226-invert-binary-tree) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/chanchal-solanki/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
@@ -209,6 +210,7 @@
 | [0133-clone-graph](https://github.com/chanchal-solanki/Leetcode/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/chanchal-solanki/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0207-course-schedule](https://github.com/chanchal-solanki/Leetcode/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chanchal-solanki/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -349,6 +351,7 @@
 | ------- |
 | [0133-clone-graph](https://github.com/chanchal-solanki/Leetcode/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/chanchal-solanki/Leetcode/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0210-course-schedule-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/chanchal-solanki/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -386,6 +389,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/chanchal-solanki/Leetcode/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0210-course-schedule-ii) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
