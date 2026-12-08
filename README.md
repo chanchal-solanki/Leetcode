@@ -41,6 +41,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/chanchal-solanki/Leetcode/tree/master/0049-group-anagrams) |
+| [0127-word-ladder](https://github.com/chanchal-solanki/Leetcode/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/chanchal-solanki/Leetcode/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/chanchal-solanki/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/chanchal-solanki/Leetcode/tree/master/0141-linked-list-cycle) |
@@ -70,6 +71,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/chanchal-solanki/Leetcode/tree/master/0112-path-sum) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0127-word-ladder](https://github.com/chanchal-solanki/Leetcode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/chanchal-solanki/Leetcode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/chanchal-solanki/Leetcode/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/chanchal-solanki/Leetcode/tree/master/0199-binary-tree-right-side-view) |
@@ -126,6 +128,7 @@
 | [0058-length-of-last-word](https://github.com/chanchal-solanki/Leetcode/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/chanchal-solanki/Leetcode/tree/master/0071-simplify-path) |
 | [0115-distinct-subsequences](https://github.com/chanchal-solanki/Leetcode/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/chanchal-solanki/Leetcode/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/chanchal-solanki/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/chanchal-solanki/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/chanchal-solanki/Leetcode/tree/master/0242-valid-anagram) |
@@ -400,4 +403,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/chanchal-solanki/Leetcode/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/chanchal-solanki/Leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
