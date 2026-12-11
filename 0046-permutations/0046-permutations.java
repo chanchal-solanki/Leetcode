@@ -1,30 +1,23 @@
 class Solution {
     public List<List<Integer>> permute(int[] nums) {
-        List<List<Integer>> ans = new ArrayList<>();
-        backtrack(0,nums,ans);
-        return ans;
+        List<List<Integer>> permute = new ArrayList<>();
+        permutations(0,nums,new LinkedHashSet<>(),permute);
+        return permute;        
     }
-    
-    public static void backtrack(int idx,int[] arr,List<List<Integer>> ans){
-        if(idx == arr.length){
-            ArrayList<Integer> list = new ArrayList<>();
-            for(int i = 0; i<arr.length; i++){
-                list.add(arr[i]);
-            }
-            ans.add(new ArrayList<>(list));
+
+    public void permutations(int start ,int[] nums,Set<Integer> set ,List<List<Integer>> permute){
+        int n = nums.length;
+
+        if(set.size() == n ) {
+            permute.add(new ArrayList<>(List.copyOf(set)));
             return;
         }
 
-        for(int i = idx; i<arr.length; i++){
-            swap(idx,i,arr);
-            backtrack(idx+1,arr,ans);
-            swap(idx,i,arr);
+        for(int i=0; i<n; i++){
+            if(set.contains(nums[i])) continue;
+            set.add(nums[i]);
+            permutations(i,nums,set,permute);
+            set.remove(nums[i]);
         }
-    }
-
-    public static void swap(int i, int j,int arr[]){
-        int temp = arr[i];
-        arr[i] = arr[j];
-        arr[j] = temp;
     }
 }
