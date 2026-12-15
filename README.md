@@ -9,6 +9,7 @@
 | [0049-group-anagrams](https://github.com/chanchal-solanki/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/chanchal-solanki/Leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/chanchal-solanki/Leetcode/tree/master/0066-plus-one) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0130-surrounded-regions](https://github.com/chanchal-solanki/Leetcode/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/chanchal-solanki/Leetcode/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chanchal-solanki/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -204,6 +205,7 @@
 | [0100-same-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/chanchal-solanki/Leetcode/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/chanchal-solanki/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
@@ -237,6 +239,7 @@
 | [0100-same-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/chanchal-solanki/Leetcode/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/chanchal-solanki/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
@@ -390,6 +393,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/chanchal-solanki/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 ## Iterator
 |  |
@@ -424,4 +428,8 @@
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0052-n-queens-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
