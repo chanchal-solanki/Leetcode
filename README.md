@@ -24,6 +24,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/chanchal-solanki/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/chanchal-solanki/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/chanchal-solanki/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1992-find-all-groups-of-farmland](https://github.com/chanchal-solanki/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chanchal-solanki/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/chanchal-solanki/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/chanchal-solanki/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -85,6 +86,7 @@
 | [0210-course-schedule-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0909-snakes-and-ladders](https://github.com/chanchal-solanki/Leetcode/tree/master/0909-snakes-and-ladders) |
+| [1992-find-all-groups-of-farmland](https://github.com/chanchal-solanki/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/chanchal-solanki/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
@@ -94,6 +96,7 @@
 | [0289-game-of-life](https://github.com/chanchal-solanki/Leetcode/tree/master/0289-game-of-life) |
 | [0835-image-overlap](https://github.com/chanchal-solanki/Leetcode/tree/master/0835-image-overlap) |
 | [0909-snakes-and-ladders](https://github.com/chanchal-solanki/Leetcode/tree/master/0909-snakes-and-ladders) |
+| [1992-find-all-groups-of-farmland](https://github.com/chanchal-solanki/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/chanchal-solanki/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3665-twisted-mirror-path-count](https://github.com/chanchal-solanki/Leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/chanchal-solanki/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -232,6 +235,7 @@
 | [0210-course-schedule-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/chanchal-solanki/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/chanchal-solanki/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
