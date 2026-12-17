@@ -9,6 +9,7 @@
 | [0049-group-anagrams](https://github.com/chanchal-solanki/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/chanchal-solanki/Leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/chanchal-solanki/Leetcode/tree/master/0066-plus-one) |
+| [0079-word-search](https://github.com/chanchal-solanki/Leetcode/tree/master/0079-word-search) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0130-surrounded-regions](https://github.com/chanchal-solanki/Leetcode/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/chanchal-solanki/Leetcode/tree/master/0135-candy) |
@@ -92,6 +93,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/chanchal-solanki/Leetcode/tree/master/0054-spiral-matrix) |
+| [0079-word-search](https://github.com/chanchal-solanki/Leetcode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/chanchal-solanki/Leetcode/tree/master/0130-surrounded-regions) |
 | [0289-game-of-life](https://github.com/chanchal-solanki/Leetcode/tree/master/0289-game-of-life) |
 | [0835-image-overlap](https://github.com/chanchal-solanki/Leetcode/tree/master/0835-image-overlap) |
@@ -138,6 +140,7 @@
 | [0049-group-anagrams](https://github.com/chanchal-solanki/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/chanchal-solanki/Leetcode/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/chanchal-solanki/Leetcode/tree/master/0071-simplify-path) |
+| [0079-word-search](https://github.com/chanchal-solanki/Leetcode/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/chanchal-solanki/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/chanchal-solanki/Leetcode/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/chanchal-solanki/Leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -221,6 +224,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/chanchal-solanki/Leetcode/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -341,6 +345,7 @@
 | [0046-permutations](https://github.com/chanchal-solanki/Leetcode/tree/master/0046-permutations) |
 | [0052-n-queens-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/chanchal-solanki/Leetcode/tree/master/0077-combinations) |
+| [0079-word-search](https://github.com/chanchal-solanki/Leetcode/tree/master/0079-word-search) |
 ## Simulation
 |  |
 | ------- |
