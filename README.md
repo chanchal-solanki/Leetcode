@@ -114,6 +114,7 @@
 | [0066-plus-one](https://github.com/chanchal-solanki/Leetcode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chanchal-solanki/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/chanchal-solanki/Leetcode/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/chanchal-solanki/Leetcode/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/chanchal-solanki/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/chanchal-solanki/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -477,4 +478,8 @@
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/chanchal-solanki/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/chanchal-solanki/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
