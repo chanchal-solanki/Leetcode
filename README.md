@@ -9,6 +9,7 @@
 | [0049-group-anagrams](https://github.com/chanchal-solanki/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/chanchal-solanki/Leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/chanchal-solanki/Leetcode/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/chanchal-solanki/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/chanchal-solanki/Leetcode/tree/master/0079-word-search) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/chanchal-solanki/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0130-surrounded-regions](https://github.com/chanchal-solanki/Leetcode/tree/master/0130-surrounded-regions) |
@@ -98,6 +99,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/chanchal-solanki/Leetcode/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/chanchal-solanki/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/chanchal-solanki/Leetcode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/chanchal-solanki/Leetcode/tree/master/0130-surrounded-regions) |
 | [0289-game-of-life](https://github.com/chanchal-solanki/Leetcode/tree/master/0289-game-of-life) |
@@ -302,6 +304,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/chanchal-solanki/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/chanchal-solanki/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chanchal-solanki/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/chanchal-solanki/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
