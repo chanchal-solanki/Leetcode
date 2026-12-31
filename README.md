@@ -421,6 +421,7 @@
 | [0133-clone-graph](https://github.com/chanchal-solanki/Leetcode/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/chanchal-solanki/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/chanchal-solanki/Leetcode/tree/master/0210-course-schedule-ii) |
+| [1791-find-center-of-star-graph](https://github.com/chanchal-solanki/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/chanchal-solanki/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
